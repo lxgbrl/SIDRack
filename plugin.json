@@ -1,0 +1,28 @@
+ {
+  "slug": "SIDRack",
+  "name": "Studio Gabriel Free",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Studio Gabriel",
+  "author": "Alex",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SIDModule",
+      "name": "SID Chip",
+      "description": "Authentic MOS Technology 6581 SID chip emulation with 3 voices, multimode filter, and modulation",
+      "tags": [
+        "Oscillator",
+        "Filter", 
+        "Envelope generator",
+        "Vintage"
+      ]
+    }
+  ]
+}
